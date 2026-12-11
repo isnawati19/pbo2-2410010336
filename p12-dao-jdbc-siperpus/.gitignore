@@ -1,0 +1,8 @@
+# Kredensial database tidak boleh di-commit
+config.properties
+
+# Hasil build dan berkas pribadi NetBeans
+target/
+nbproject/private/
+nb-configuration.xml
+*.class
